@@ -13,7 +13,7 @@ _by **Isv0x1**_ · [LinkedIn](https://www.linkedin.com/in/islam-salem-5a13a032b/
 
 Every case approaches the incident from an investigator's and defender's point of view: how the attack happened, which security weaknesses were involved, how the attackers gained access, and what could have prevented or detected the activity. Real-world incidents serve as the educational reference; each case pairs that analysis with a controlled, self-contained lab simulation.
 
-> **Case 01 — MGM Resorts Cyberattack (2023)** is available now. Cases 02–50 are in development.
+> **[Case 01 — MGM Resorts Cyberattack (2023)](https://github.com/islamSalem78/Cyber-Incident-Files/tree/main/case1)** is available now. Cases 02–50 are in development.
 
 📖 **Published write-up:** [Cyber Incident Files #001 — MGM Resorts Cyberattack (2023): From Help Desk Social Engineering to Enterprise-Wide Disruption](https://medium.com/@isv0x1/cyber-incident-files-001-mgm-resorts-cyberattack-2023-from-help-desk-social-engineering-to-da5fcc0f0234) on Medium.
 
@@ -38,7 +38,7 @@ Every case approaches the incident from an investigator's and defender's point o
 
 | Case | Incident | Status |
 |---|---|---|
-| [Case 01](./case1/) | [MGM Resorts Cyberattack (2023)](./case1/) | **Available** |
+| [Case 01 — MGM Resorts Cyberattack (2023)](https://github.com/islamSalem78/Cyber-Incident-Files/tree/main/case1) | MGM Resorts International · September 2023 | **Available** · [Write-up](https://medium.com/@isv0x1/cyber-incident-files-001-mgm-resorts-cyberattack-2023-from-help-desk-social-engineering-to-da5fcc0f0234) |
 | Case 02 | Coming Soon | Planned |
 | Case 03 | Coming Soon | Planned |
 | Case 04 | Coming Soon | Planned |
@@ -106,7 +106,7 @@ Cyber-Incident-Files/
     └── Evidence/            # Screenshots, logs, and supporting evidence
 ```
 
-### Start with Case 01
+### Start with Case 01 — MGM Resorts Cyberattack (2023)
 
 1. Read the [Case 01 overview](./case1/README.md) for the incident background and lab summary.
 2. Open the [original case report](./case1/Case-Report.docx) for the full investigation write-up.
