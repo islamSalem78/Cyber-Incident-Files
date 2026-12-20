@@ -5,7 +5,8 @@
 > **Case status:** Available  
 > **Real-world incident:** MGM Resorts International — September 2023  
 > **Lab simulation:** MGX Cyber Range — Case MGX-IR-001 (fictional, local-only)  
-> **Author:** Isv0x1
+> **Author:** Isv0x1  
+> **Published article:** [Medium — Cyber Incident Files #001: MGM Resorts Cyberattack (2023)](https://medium.com/@isv0x1/cyber-incident-files-001-mgm-resorts-cyberattack-2023-from-help-desk-social-engineering-to-da5fcc0f0234)
 
 [← Back to the Case Directory](../README.md)
 
@@ -104,6 +105,7 @@ See [Lab/README.md](./Lab/README.md) for full instructions and [Solution/README.
 
 ## References & Further Reading
 
+- **Published article (Medium):** [Cyber Incident Files #001 — MGM Resorts Cyberattack (2023): From Help Desk Social Engineering to Enterprise-Wide Disruption](https://medium.com/@isv0x1/cyber-incident-files-001-mgm-resorts-cyberattack-2023-from-help-desk-social-engineering-to-da5fcc0f0234)
 - **Original case report:** [Case-Report.docx](./Case-Report.docx) (this repository)
 - **Lab source & docs:** [Lab/MGX-Cyber-Range/](./Lab/MGX-Cyber-Range/)
 - **CISA / FBI advisory on Scattered Spider (AA23-320A):** <https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-320a>

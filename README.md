@@ -15,6 +15,8 @@ Every case approaches the incident from an investigator's and defender's point o
 
 > **Case 01 — MGM Resorts Cyberattack (2023)** is available now. Cases 02–50 are in development.
 
+📖 **Published write-up:** [Cyber Incident Files #001 — MGM Resorts Cyberattack (2023): From Help Desk Social Engineering to Enterprise-Wide Disruption](https://medium.com/@isv0x1/cyber-incident-files-001-mgm-resorts-cyberattack-2023-from-help-desk-social-engineering-to-da5fcc0f0234) on Medium.
+
 ---
 
 ## What Each Case Contains
@@ -110,7 +112,8 @@ Cyber-Incident-Files/
 2. Open the [original case report](./case1/Case-Report.docx) for the full investigation write-up.
 3. Run the [lab simulation](./case1/Lab/) locally in an isolated Docker container.
 4. Follow the [technical walkthrough and solution](./case1/Solution/README.md).
-5. Review the [evidence](./case1/Evidence/README.md) — screenshots and verification logs.
+5. Review the [evidence](./case1/Evidence/README.md) — screenshots and supporting material.
+6. Read the [published Case 01 article on Medium](https://medium.com/@isv0x1/cyber-incident-files-001-mgm-resorts-cyberattack-2023-from-help-desk-social-engineering-to-da5fcc0f0234).
 
 ---
 
