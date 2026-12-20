@@ -1,0 +1,27 @@
+# Python / tooling
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.coverage
+htmlcov/
+
+# Lab runtime state (generated when running MGX Cyber Range locally)
+case1/Lab/MGX-Cyber-Range/lab_data/state.json
+case1/Lab/MGX-Cyber-Range/lab_data/events.jsonl
+case1/Lab/MGX-Cyber-Range/lab_data/restore-manifest.json
+case1/Lab/MGX-Cyber-Range/lab_data/share/*.mgx-backup
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Local environment / secrets
+.env
+.env.*

@@ -1,0 +1,25 @@
+services:
+  mgx-web:
+    build: .
+    container_name: mgx-web
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      - MGX_DATA_DIR=/data
+    volumes:
+      - mgx_data:/data
+    networks: [mgx_internal]
+    read_only: true
+    tmpfs: [/tmp]
+    security_opt: [no-new-privileges:true]
+    cap_drop: [ALL]
+    pids_limit: 100
+    mem_limit: 512m
+    restart: unless-stopped
+
+networks:
+  mgx_internal:
+    internal: true
+
+volumes:
+  mgx_data:
