@@ -70,7 +70,7 @@ All stages are gated **server-side** by an ordered state machine. A disabled but
 ### Lab quick start
 
 ```bash
-cd case1/Lab/MGX-Cyber-Range
+cd Case-01-MGM-Resorts-Cyberattack-2023/Lab/MGX-Cyber-Range
 docker compose up --build
 ```
 
