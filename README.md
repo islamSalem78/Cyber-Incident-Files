@@ -3,7 +3,7 @@
 # Cyber Incident Files
 
 **Real-World Cyberattack Investigations & Simulated Labs**  
-_by **Isv0x1**_
+_by **Isv0x1**_ · [LinkedIn](https://www.linkedin.com/in/islam-salem-5a13a032b/) · [Medium](https://medium.com/@isv0x1)
 
 ---
 
@@ -122,6 +122,14 @@ Cyber-Incident-Files/
 To turn major cybersecurity incidents into practical learning experiences.
 
 Rather than simply reading about how an organization was compromised, you investigate the attack chain, understand the underlying security failures, and explore how similar incidents can be prevented.
+
+---
+
+## Connect
+
+- **LinkedIn:** [Islam Salem](https://www.linkedin.com/in/islam-salem-5a13a032b/)
+- **Medium:** [@isv0x1](https://medium.com/@isv0x1)
+- **GitHub:** [islamSalem78](https://github.com/islamSalem78)
 
 ---
 
